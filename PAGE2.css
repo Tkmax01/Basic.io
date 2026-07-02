@@ -1,0 +1,60 @@
+/* ©Tejas Kumar 2026 HTML Basics */
+
+.BG-Img {
+    background-image: url('PG2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; 
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    text-align: top;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    max-width: 100vw;
+    font-family: 'Courier New', Courier, monospace !important
+}
+
+*{
+    color: lightgreen;
+}
+
+.center-nav-wrapper {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 35px 0 !important;
+    position: relative !important;
+    z-index: 99999 !important; 
+}
+
+.terminal-home-btn {
+    color: lightgreen !important;
+    text-decoration: none !important;
+    font-size: 1.2rem !important;
+    font-weight: bold !important;
+    padding: 12px 30px !important;
+    border: 1px solid rgba(144, 238, 144, 0.4) !important;
+    background: rgba(0, 0, 0, 0.9) !important;
+    border-radius: 4px !important;
+    display: inline-block !important;
+    pointer-events: auto !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.terminal-home-btn:hover {
+    background: lightgreen !important;
+    color: black !important;
+    box-shadow: 0 0 20px rgba(144, 238, 144, 0.6) !important;
+    transform: translateY(-2px) !important;
+}
+
+.Info-Layout ~ .popup-overlay-image {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
